@@ -1,6 +1,6 @@
-# Flipkart Agent - Document Query System
+# Flipkart Agent - HIVE to YAML convertor
 
-A full-stack application for querying documents using AI agents. The system consists of a FastAPI backend with OpenAI integration and a React frontend with a clean chat interface.
+A full-stack application for converting hive queries to YAML config files that can be executed by Cerebrum ETL engine, using AI agents. The system consists of a FastAPI backend with OpenAI integration and a React frontend with a clean chat interface.
 
 ## Project Structure
 
